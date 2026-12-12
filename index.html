@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BetterTalk English speaking practice</title>
+<meta name="claude:search" content="A bilingual Sinhala and English website for an English speaking-practice service that pairs people with friendly one-to-one conversation partners. Built like a chat conversation with speech bubbles, a voice waveform, giant rounded display type, a topic roller with a one-minute timer, an audience picker, FAQs and WhatsApp buttons. Royal blue, warm off-white, pastel yellow and pink. A landing page or language-practice site.">
+<meta name="description" content="BetterTalk pairs you with a friendly speaking partner for three 45-minute English conversations a week, at times that suit you. No exams, no pressure.">
+<meta name="theme-color" content="#1E3FFF">
+<meta property="og:title" content="BetterTalk — Real People. Real Conversations. Real Confidence.">
+<meta property="og:description" content="One-to-one English speaking practice for Sri Lankans. Three 45-minute sessions a week, at times that suit you.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BetterTalk","slogan":"Real People. Real Conversations. Real Confidence.","description":"One-to-one English speaking practice with friendly speaking partners for Sri Lankans who understand English but want to speak confidently.","areaServed":"LK","contactPoint":{"@type":"ContactPoint","telephone":"+94743544760","contactType":"customer service","availableLanguage":["Sinhala","English"]}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;600;800&family=Noto+Sans+Sinhala:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FAF6EE,#0A0D2B);--paper:light-dark(#fff,#13174A);--ink:light-dark(#0E1235,#F5F1E8);--mute:light-dark(#50557A,#B4B8DA);--line:light-dark(#EAE2D2,#252A63);--blue:#1E3FFF;--navy:#0E1235;--yel:#FFE680;--pink:#FFC9D6;--wa:#1DAA52}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:90px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,"Noto Sans Sinhala",system-ui,sans-serif;overflow-x:clip}
+html[lang=si] body{font-family:"Noto Sans Sinhala",Manrope,system-ui,sans-serif;line-height:1.8}
+html[lang=si] [lang=en]:not(html),html[lang=en] [lang=si]:not(html){display:none!important}
+h1,h2,h3{margin:0;font-family:Unbounded,"Noto Sans Sinhala",sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em}
+html[lang=si] :is(h1,h2,h3){font-family:"Noto Sans Sinhala",Unbounded,sans-serif;font-weight:900;line-height:1.3;letter-spacing:0}
+h2{font-size:clamp(30px,4.6vw,52px)}p{margin:0}a{color:inherit}
+.band{padding-block:clamp(64px,9vw,128px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin-inline:auto}.sub{color:var(--mute);font-size:clamp(16.5px,1.6vw,18.5px);max-width:60ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:999px;border:0;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wa-b{background:var(--wa);color:#fff;box-shadow:0 12px 28px -12px rgba(29,170,82,.8)}.btn svg{width:22px;height:22px;flex:none}
+.rv{transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.js .rv:not(.in){opacity:0;transform:translateY(26px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv:not(.in){opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2.4a9.6 9.6 0 0 0-8.3 14.4L2.4 21.6l4.9-1.3A9.6 9.6 0 1 0 12 2.4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.1c.3-.1.6 0 .8.3l1 1.9c.1.3.1.6-.1.8l-.6.7c.6 1.2 1.5 2.1 2.7 2.7l.7-.6c.2-.2.5-.2.8-.1l1.9 1c.3.2.4.5.3.8-.3 1-1.2 1.6-2.2 1.5-3.3-.4-5.9-3-6.3-6.3-.1-1 .5-1.9 1-2.7z" fill="currentColor"/></symbol></svg>
+
+<style>
+.top{position:sticky;top:10px;z-index:50;padding:0 max(3vw,10px)}
+.bar{max-width:1240px;margin:auto;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 18px;border-radius:999px;background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 10px 30px -18px rgba(14,18,53,.4)}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font:900 19px Unbounded,sans-serif;letter-spacing:-.03em;flex:none}
+.mk{width:34px;height:30px;background:var(--blue);border-radius:14px 14px 14px 4px;display:grid;place-items:center}.mk i{display:flex;gap:3px}.mk i b{width:4px;height:4px;border-radius:50%;background:var(--yel)}
+.nl{display:flex;gap:2px;margin-left:auto}.nl a{text-decoration:none;font-weight:700;font-size:14.5px;padding:8px 13px;border-radius:999px;color:var(--mute)}.nl a:hover{background:var(--bg);color:var(--ink)}
+.sw{display:flex;border-radius:999px;background:var(--bg);padding:3px;border:1px solid var(--line)}
+.sw button{min-height:38px;min-width:46px;border:0;border-radius:999px;background:none;color:var(--mute);font:800 14px "Noto Sans Sinhala",Manrope,sans-serif;cursor:pointer;padding:0 12px}
+.sw button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.bar .wa-b{min-height:44px;padding:8px 16px;font-size:14.5px}
+@media(max-width:940px){.nl{display:none}.sw{margin-left:auto}}@media(max-width:440px){.bar .wa-b span{display:none}.bar .wa-b{padding:8px 11px}.logo{font-size:16px}}
+</style>
+<div class="top"><div class="bar">
+ <a class="logo" href="#top" aria-label="BetterTalk"><span class="mk" aria-hidden="true"><i><b></b><b></b><b></b></i></span>BetterTalk</a>
+ <nav class="nl" aria-label="Sections">
+  <a href="#why"><span lang="si">ඇයි?</span><span lang="en">Why</span></a>
+  <a href="#how"><span lang="si">කොහොමද?</span><span lang="en">How</span></a>
+  <a href="#try"><span lang="si">Try කරන්න</span><span lang="en">Try it</span></a>
+  <a href="#who"><span lang="si">කාටද?</span><span lang="en">For you</span></a>
+  <a href="#faq">FAQ</a>
+ </nav>
+ <div class="sw" role="group" aria-label="Language / භාෂාව"><button type="button" id="l-si" data-l="si" aria-pressed="false">සිං</button><button type="button" id="l-en" data-l="en" aria-pressed="true">EN</button></div>
+ <a class="btn wa-b wa" href="https://wa.me/94743544760" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+</div></div>
+
+<main id="top">
+<style>
+.hero{padding-top:clamp(36px,5vw,72px);position:relative}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,60px);align-items:center}
+.kick{display:inline-flex;gap:10px;align-items:center;font-weight:800;font-size:14.5px;background:var(--paper);border:1px solid var(--line);padding:7px 16px 7px 8px;border-radius:999px}
+.kick em{font-style:normal;background:var(--pink);color:var(--navy);padding:2px 10px;border-radius:999px}
+.hero h1{font-size:clamp(40px,6.4vw,82px);margin:22px 0 22px;font-weight:900;letter-spacing:-.035em;line-height:1}
+html[lang=si] .hero h1{font-size:clamp(36px,5.4vw,66px);line-height:1.25}
+.hero h1 .sq{display:inline-block;background:var(--blue);color:#fff;padding:0 .22em .04em;border-radius:.32em .32em .32em .08em;transform:rotate(-2deg)}
+.hero .sub{font-size:clamp(17.5px,1.9vw,21px);color:var(--ink);opacity:.82}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.hero .wa-b{min-height:62px;padding:14px 30px;font-size:17.5px}
+.ol{background:transparent;border:2px solid var(--ink)!important;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.chips span{font-size:14px;font-weight:700;padding:6px 14px;border-radius:999px;border:1.5px dashed var(--line);color:var(--mute)}
+.stage{position:relative;background:var(--blue);border-radius:40px 40px 40px 12px;padding:clamp(20px,2.6vw,30px);color:#fff;overflow:hidden;min-height:520px;display:flex;flex-direction:column;gap:12px;box-shadow:0 40px 80px -40px rgba(30,63,255,.7)}
+.stage::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);right:-140px;top:-160px}
+.sh{display:flex;align-items:center;gap:10px;position:relative}.sh b{font-weight:800}.sh small{display:block;font-size:13px;opacity:.8}
+.av{width:44px;height:44px;border-radius:50%;flex:none;overflow:hidden;background:var(--yel)}.av svg{width:100%;height:100%;display:block}
+.live{margin-left:auto;font-size:13px;font-weight:800;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;display:flex;gap:6px;align-items:center}.live i{width:8px;height:8px;border-radius:50%;background:#5CF08E;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.25}}
+.msgs{display:flex;flex-direction:column;gap:10px;position:relative;flex:1;justify-content:flex-end}
+.m{max-width:84%;padding:12px 16px;border-radius:22px 22px 22px 6px;background:#fff;color:var(--navy);font-weight:600;font-size:15.5px;line-height:1.45;animation:pop .5s cubic-bezier(.2,1.4,.4,1) both}
+.m.me{align-self:flex-end;background:var(--yel);border-radius:22px 22px 6px 22px}.m.pk{background:var(--pink)}
+.m small{display:block;font-size:12.5px;font-weight:700;opacity:.6;margin-top:2px}
+.m:nth-child(1){animation-delay:.3s}.m:nth-child(2){animation-delay:1.1s}.m:nth-child(3){animation-delay:1.9s}.m:nth-child(4){animation-delay:2.7s}.m:nth-child(5){animation-delay:3.5s}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.92)}}
+.wave{display:flex;align-items:center;gap:4px;height:46px;padding:0 14px;background:rgba(255,255,255,.12);border-radius:999px;position:relative}
+.wave .mic{width:30px;height:30px;border-radius:50%;background:var(--yel);display:grid;place-items:center;flex:none;margin-right:6px}
+.wave i{flex:1;max-width:5px;height:60%;background:#fff;border-radius:3px;animation:wv 1.1s ease-in-out infinite;transform-origin:center}
+@keyframes wv{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.wave span{margin-left:auto;font:700 14px Unbounded,sans-serif;padding-left:10px}
+.stk{position:absolute;right:-8px;top:-18px;background:var(--yel);color:var(--navy);font:900 15px Unbounded,sans-serif;padding:12px 18px;border-radius:20px 20px 20px 4px;transform:rotate(6deg);box-shadow:0 14px 30px -14px rgba(0,0,0,.4);z-index:2}
+.hw{position:relative}
+@media(max-width:880px){.hg{grid-template-columns:1fr}.stage{min-height:460px}}
+</style>
+<section class="band hero" aria-labelledby="h1">
+ <div class="w hg">
+  <div>
+   <span class="kick rv"><em>BetterTalk</em> Real People. Real Conversations. Real Confidence.</span>
+   <h1 id="h1" class="rv"><span lang="si">English දන්නවා. ඒත් <span class="sq">කතා කරන්න</span> අමාරුද?</span><span lang="en">You already know English. <span class="sq">Let's talk.</span></span></h1>
+   <p class="sub rv"><span lang="si">ඔයාට ඕනේ තවත් English class එකක් නෙමෙයි. ඔයා දන්න English ටික කතා කරන්න partner කෙනෙක්.</span><span lang="en">You don't need another English class. You need a partner to speak the English you already know.</span></p>
+   <div class="ctas rv">
+    <a class="btn wa-b wa" href="https://wa.me/94743544760" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span lang="si">WhatsApp එකෙන් පටන් ගමු</span><span lang="en">Start on WhatsApp</span></a>
+    <a class="btn ol" href="#try"><span lang="si">විනාඩියක් කතා කරලා බලන්න</span><span lang="en">Try speaking for 1 minute</span></a>
+   </div>
+   <div class="chips rv"><span lang="si">Exams නෑ</span><span lang="en">No exams</span><span lang="si">Classroom නෑ</span><span lang="en">No classroom</span><span lang="si">Pressure නෑ</span><span lang="en">No pressure</span><span lang="si">One-to-one</span><span lang="en">One-to-one</span></div>
+  </div>
+  <div class="hw rv">
+   <span class="stk" aria-hidden="true">45:00</span>
+   <div class="stage" role="img" aria-label="Illustration of a friendly English conversation between a learner and a speaking partner">
+    <div class="sh"><span class="av" id="av1"></span><div><b>Speaking partner</b><small lang="si">ඔයාගේ BetterTalk session එක</small><small lang="en">Your BetterTalk session</small></div><span class="live"><i></i>Live</span></div>
+    <div class="msgs" aria-hidden="true">
+     <p class="m">Hi! How was your week? 😊<small>Partner</small></p>
+     <p class="m me">Umm… it was busy. I had a… presentation?<small>You</small></p>
+     <p class="m">Nice! Tell me about it. Take your time.<small>Partner</small></p>
+     <p class="m me">Actually, it went really well. I was nervous, but I spoke clearly!<small>You</small></p>
+     <p class="m pk">That's a big step. Let's keep going 🙌<small>Partner</small></p>
+    </div>
+    <div class="wave" aria-hidden="true"><span class="mic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E1235" stroke-width="2.4" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span id="wv" style="display:contents"></span><span>You're speaking</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.mq{background:var(--yel);color:var(--navy);overflow:hidden;border-block:2px solid var(--navy);transform:rotate(-1.2deg);margin:8px -10px 0}
+.mt{display:flex;gap:18px;width:max-content;padding:16px 0;animation:mq 38s linear infinite}
+.mt span{font:700 clamp(18px,2.2vw,26px) Unbounded,sans-serif;white-space:nowrap;display:flex;align-items:center;gap:18px}.mt span::after{content:"";width:14px;height:12px;background:var(--blue);border-radius:6px 6px 6px 2px}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="mt" id="mt"></div></div>
+
+<style>
+.big{background:var(--navy);color:#fff;margin-top:40px}
+.big h2{color:#fff;max-width:18ch}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:48px;border-top:2px solid rgba(255,255,255,.18)}
+.t{padding:34px clamp(16px,2.5vw,36px) 10px 0;display:flex;flex-direction:column;gap:12px}
+.t+.t{border-left:2px solid rgba(255,255,255,.18);padding-left:clamp(16px,2.5vw,36px)}
+.t .n{font:900 clamp(84px,11vw,150px)/.9 Unbounded,sans-serif;letter-spacing:-.06em;color:var(--yel)}
+.t:nth-child(2) .n{color:var(--pink)}.t:nth-child(3) .n{color:#8FA2FF;font-size:clamp(60px,7.6vw,104px);line-height:1.1}
+.t h3{font-size:clamp(19px,2vw,23px);color:#fff}.t p{color:#B9BEE6}
+@media(max-width:820px){.trio{grid-template-columns:1fr}.t+.t{border-left:0;border-top:2px solid rgba(255,255,255,.18);padding-left:0}}
+</style>
+<section class="band big" aria-labelledby="h-big">
+ <div class="w">
+  <h2 id="h-big" class="rv"><span lang="si">සරලයි. නිතිපතා. ඔයාට ගැලපෙන විදිහට.</span><span lang="en">Simple. Regular. Built around you.</span></h2>
+  <div class="trio">
+   <div class="t rv"><span class="n">3×</span><h3><span lang="si">සතියට speaking sessions 3ක්</span><span lang="en">Three sessions every week</span></h3><p><span lang="si">නිතර කතා කරනකොට තමයි confidence එක හැදෙන්නේ.</span><span lang="en">Speaking often is what builds confidence.</span></p></div>
+   <div class="t rv"><span class="n">45′</span><h3><span lang="si">එක session එකකට විනාඩි 45ක්</span><span lang="en">45 minutes per session</span></h3><p><span lang="si">කතාව ගලාගෙන යන්න ඇති තරම් වෙලාව — හදිසියක් නෑ.</span><span lang="en">Enough time for a real conversation to flow — no rushing.</span></p></div>
+   <div class="t rv"><span class="n" lang="si">ඔයා</span><span class="n" lang="en">You</span><h3><span lang="si">වෙලාව තෝරන්නේ ඔයාමයි</span><span lang="en">You choose the time</span></h3><p><span lang="si">Office එකෙන් පස්සේ, lectures අතරේ, weekend එකේ — ඔයාට ගැලපෙන විදිහට.</span><span lang="en">After work, between lectures or at the weekend — whatever suits you.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.th{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.th .stickyh{position:sticky;top:110px}
+.thread{display:flex;flex-direction:column;gap:14px}
+.tb{max-width:min(560px,92%);background:var(--paper);border:1px solid var(--line);padding:16px 20px;border-radius:26px 26px 26px 6px;font-weight:700;font-size:17px;line-height:1.5}
+.tb small{display:block;font-weight:500;color:var(--mute);font-size:15px;margin-top:4px}
+.tb:nth-child(even){align-self:flex-end;border-radius:26px 26px 6px 26px;background:var(--pink);border-color:transparent;color:var(--navy)}.tb:nth-child(even) small{color:#5A4250}
+.ans{align-self:stretch;max-width:none;background:var(--blue)!important;color:#fff!important;border:0;border-radius:26px 26px 26px 6px!important;font-size:clamp(18px,2vw,22px);padding:22px 26px}
+.ans small{color:#D6DCFF!important}
+.dots{display:inline-flex;gap:5px;padding:14px 18px;background:var(--paper);border:1px solid var(--line);border-radius:20px 20px 20px 6px;width:max-content}.dots i{width:8px;height:8px;border-radius:50%;background:var(--mute);animation:dt 1.2s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dt{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-5px);opacity:1}}
+@media(max-width:860px){.th{grid-template-columns:1fr}.th .stickyh{position:static}}
+</style>
+<section class="band" id="why" aria-labelledby="h-why">
+ <div class="w th">
+  <div class="stickyh rv"><h2 id="h-why"><span lang="si">මේ ඔයාගේ කතාවද?</span><span lang="en">Is this your story too?</span></h2>
+   <p class="sub"><span lang="si">English තේරෙනවා. කියවන්න පුළුවන්. ලියන්නත් පුළුවන්. ඒත් කතා කරන්න ගියාම… හිරවෙනවා.</span><span lang="en">You understand English. You can read it. You can write it. But when it's time to speak… you freeze.</span></p></div>
+  <div class="thread" id="thread"></div>
+ </div>
+</section>
+
+<style>
+.vs{background:var(--paper);border-block:1px solid var(--line)}
+.vg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:0;margin-top:44px;align-items:stretch}
+.vc{border-radius:32px;padding:clamp(22px,3vw,36px)}
+.vc h3{font-size:22px;margin-bottom:20px}
+.cl{background:var(--bg);border:2px dashed var(--line);color:var(--mute)}
+.bt{background:var(--blue);color:#fff;transform:rotate(1deg);box-shadow:0 30px 60px -30px rgba(30,63,255,.7)}
+.vc ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.vc li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.vc li::before{content:"";flex:none;width:24px;height:24px;margin-top:2px;border-radius:8px;background:var(--line) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 8l8 8M16 8l-8 8' stroke='%2350557A' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center/15px no-repeat}
+.bt li::before{background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.5 3.5 7.5-8' stroke='%230E1235' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/15px no-repeat}
+.vsb{align-self:center;width:64px;height:64px;border-radius:50%;background:var(--pink);color:var(--navy);display:grid;place-items:center;font:900 18px Unbounded,sans-serif;margin:0 -20px;position:relative;z-index:2;border:5px solid var(--paper)}
+@media(max-width:820px){.vg{grid-template-columns:1fr}.vsb{margin:-20px auto}.bt{transform:none}}
+</style>
+<section class="band vs" aria-labelledby="h-vs">
+ <div class="w">
+  <h2 id="h-vs" class="rv"><span lang="si">Class එකක් නෙමෙයි. කතාවක්.</span><span lang="en">Not a class. A conversation.</span></h2>
+  <p class="sub rv"><span lang="si">Grammar ඉගෙන ගන්න classes හොඳයි. ඒත් කතා කරන්න පුරුදු වෙන්නේ කතා කරලාමයි.</span><span lang="en">Classes are great for grammar. But you only get better at speaking by speaking.</span></p>
+  <div class="vg">
+   <div class="vc cl rv"><h3><span lang="si">සාමාන්‍ය English class</span><span lang="en">Traditional English class</span></h3><ul id="v-old"></ul></div>
+   <span class="vsb" aria-hidden="true">vs</span>
+   <div class="vc bt rv"><h3>BetterTalk</h3><ul id="v-new"></ul></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.hw2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.sl{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:4px}
+.sl li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.sl .k{width:56px;height:56px;border-radius:20px 20px 20px 6px;background:var(--blue);color:#fff;display:grid;place-items:center;font:900 22px Unbounded,sans-serif}
+.sl li:nth-child(2) .k{background:var(--yel);color:var(--navy)}.sl li:nth-child(3) .k{background:var(--pink);color:var(--navy)}.sl li:nth-child(4) .k{background:var(--navy);color:var(--yel)}
+:root[data-theme=dark] .sl li:nth-child(4) .k{background:#fff;color:var(--navy)}
+.sl h3{font-size:19px;margin-bottom:4px}.sl p{color:var(--mute)}
+.phone{background:#0E1235;border-radius:44px;padding:12px;max-width:380px;margin-inline:auto;width:100%;box-shadow:0 40px 80px -40px rgba(14,18,53,.6);transform:rotate(-2deg)}
+.scr{background:#EFE8DC;border-radius:34px;overflow:hidden}
+.ph{background:#128C4A;color:#fff;padding:16px 18px;display:flex;gap:10px;align-items:center;font-weight:800}.ph .mk{width:36px;height:36px;border-radius:50%}
+.ph small{display:block;font-weight:500;font-size:12.5px;opacity:.85}
+.pb{padding:16px 14px 22px;display:flex;flex-direction:column;gap:10px;min-height:360px}
+.pm{max-width:86%;padding:10px 14px;border-radius:16px;font-size:14.5px;line-height:1.5;background:#fff;color:#111;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.pm.o{align-self:flex-end;background:#D9FDD3}
+.pm time{display:block;text-align:right;font-size:11.5px;color:#667}
+.ex{font-size:13px;color:var(--mute);text-align:center;margin-top:16px}
+@media(max-width:860px){.hw2{grid-template-columns:1fr}}
+</style>
+<section class="band" id="how" aria-labelledby="h-how">
+ <div class="w hw2">
+  <div>
+   <h2 id="h-how" class="rv"><span lang="si">පටන් ගන්න එක message එකක් ඇති</span><span lang="en">One message is all it takes</span></h2>
+   <ol class="sl" id="steps"></ol>
+  </div>
+  <div class="rv">
+   <div class="phone"><div class="scr">
+    <div class="ph"><span class="mk" aria-hidden="true"><i><b></b><b></b><b></b></i></span><div>BetterTalk<small>WhatsApp</small></div></div>
+    <div class="pb">
+     <p class="pm o">ආයුබෝවන්! මට BetterTalk speaking sessions ගැන වැඩි විස්තර දැනගන්න කැමතියි.<time>7:42 PM</time></p>
+     <p class="pm"><span lang="si">ආයුබෝවන්! 😊 ඔයා English කතා කරන්න පුරුදු වෙන්න කැමති මොකටද? Job එකට, interview එකකට, studies වලට?</span><span lang="en">Hello! 😊 What would you like to practise English speaking for? Work, an interview, studies?</span><time>7:44 PM</time></p>
+     <p class="pm o"><span lang="si">Job interviews වලට. Weekdays රෑ 8ට පස්සේ හොඳයි.</span><span lang="en">For job interviews. Weekday evenings after 8 work best.</span><time>7:45 PM</time></p>
+     <p class="pm"><span lang="si">නියමයි! අපි ඔයාට ගැලපෙන speaking partner කෙනෙක් එක්ක connect කරන්නම්.</span><span lang="en">Great! We'll connect you with a speaking partner who fits your schedule.</span><time>7:46 PM</time></p>
+    </div>
+   </div></div>
+   <p class="ex"><span lang="si">උදාහරණ chat එකක් පමණයි</span><span lang="en">Example chat for illustration</span></p>
+  </div>
+ </div>
+</section>
+
+<style>
+.gym{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.gym::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:70px solid rgba(255,255,255,.06);left:-200px;bottom:-260px}
+.gym .sub{color:#D3DAFF}.gym h2{color:#fff}
+.gb{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px;margin-top:40px}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.cats button{min-height:46px;padding:0 20px;border-radius:999px;border:2px solid rgba(255,255,255,.4);background:none;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.cats button[aria-selected=true]{background:#fff;color:var(--blue);border-color:#fff}
+.card{background:var(--bg);color:var(--ink);border-radius:34px 34px 34px 10px;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:16px;min-height:340px}
+.card .lb{font-weight:800;font-size:14px;color:var(--blue);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+:root[data-theme=dark] .card .lb{color:var(--yel)}
+.card h3{font:900 clamp(26px,3.4vw,42px)/1.12 Unbounded,sans-serif;letter-spacing:-.03em;transition:opacity .25s}
+.card h3.sh{opacity:.2}
+.card .hint{color:var(--mute)}
+.st{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.st span{background:var(--paper);border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:8px 14px;font-weight:700;font-size:15px}
+.roll{align-self:flex-start;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--pink);color:var(--navy);font:inherit;font-weight:800;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.clk{background:var(--navy);border-radius:34px;padding:26px;display:flex;flex-direction:column;gap:18px;justify-content:space-between}
+.clk output{font:900 clamp(64px,8vw,96px)/1 Unbounded,sans-serif;letter-spacing:-.05em;color:var(--yel)}
+.trk{height:14px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}.trk i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--yel));border-radius:999px;transition:width 1s linear}
+.cb{display:flex;gap:8px;flex-wrap:wrap}.cb button{flex:1;min-height:50px;border-radius:999px;border:0;font:inherit;font-weight:800;cursor:pointer;padding:0 16px}
+#go{background:var(--yel);color:var(--navy)}#rs{background:rgba(255,255,255,.12);color:#fff}
+.tip{font-size:14px;color:#B4B8DA}
+.fin1{display:none;background:var(--pink);color:var(--navy);border-radius:20px;padding:16px;font-weight:700}.fin1.on{display:block}.fin1 .btn{margin-top:12px;min-height:46px;font-size:15px;width:100%}
+@media(max-width:860px){.gb{grid-template-columns:1fr}}
+</style>
+<section class="band gym" id="try" aria-labelledby="h-try">
+ <div class="w" style="position:relative;z-index:1">
+  <h2 id="h-try" class="rv"><span lang="si">විනාඩි 1ක speaking challenge එක</span><span lang="en">The one-minute speaking challenge</span></h2>
+  <p class="sub rv"><span lang="si">Topic එකක් roll කරන්න, start ඔබන්න, විනාඩියක් එක දිගට ශබ්ද නගලා English කතා කරන්න. වැරදුනාට කමක් නෑ — නවත්තන්න එපා.</span><span lang="en">Roll a topic, press start, and speak English out loud for one full minute. Mistakes are fine — just don't stop.</span></p>
+  <div class="gb">
+   <div>
+    <div class="cats" role="tablist" aria-label="Topic type">
+     <button role="tab" id="c-day" data-c="day" aria-selected="true" aria-controls="card"><span lang="si">එදිනෙදා</span><span lang="en">Everyday</span></button>
+     <button role="tab" id="c-work" data-c="work" aria-selected="false" aria-controls="card"><span lang="si">වැඩබිම</span><span lang="en">Workplace</span></button>
+     <button role="tab" id="c-int" data-c="int" aria-selected="false" aria-controls="card">Interview</button>
+    </div>
+    <div class="card" id="card" role="tabpanel" aria-live="polite">
+     <div class="lb"><span id="cl"></span><span id="cn"></span></div>
+     <h3 id="cq"></h3>
+     <p class="hint" id="ch"></p>
+     <button type="button" class="roll" id="roll"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg><span lang="si">වෙන topic එකක් roll කරන්න</span><span lang="en">Roll another topic</span></button>
+     <div><p style="font-weight:800;font-size:14px;margin-bottom:8px"><span lang="si">මෙහෙම පටන් ගන්න පුළුවන්:</span><span lang="en">Sentence starters:</span></p><div class="st" id="cs"></div></div>
+    </div>
+   </div>
+   <div class="clk">
+    <output id="tm">1:00</output>
+    <div class="trk" role="progressbar" aria-label="Time spoken" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" id="pbar"><i id="tf"></i></div>
+    <div class="cb"><button type="button" id="go">Start</button><button type="button" id="rs">Reset</button></div>
+    <p class="tip"><span lang="si">Tip: phone එකේ record කරලා ආයේ අහලා බලන්න. ඊළඟ පාර වඩා හොඳයි!</span><span lang="en">Tip: record yourself on your phone and listen back. Next time will be better!</span></p>
+    <div class="fin1" id="fin1" role="status"><span lang="si">නියමයි! ඔයා විනාඩියක් English කතා කළා. දැන් හිතන්න — මේ වගේ විනාඩි 45ක්, සැබෑ කෙනෙක් එක්ක.</span><span lang="en">You did it — a full minute of English! Now imagine 45 minutes like this with a real partner.</span><a class="btn wa-b wa" href="https://wa.me/94743544760" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span lang="si">Partner කෙනෙක් ඉල්ලන්න</span><span lang="en">Get a speaking partner</span></a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.who h2{max-width:16ch}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.pick button{min-height:50px;padding:0 20px;border-radius:999px;border:2px solid var(--ink);background:none;color:var(--ink);font:inherit;font-weight:800;cursor:pointer;transition:transform .2s}
+.pick button:hover{transform:translateY(-2px)}
+.pick button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.pp{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:34px;overflow:hidden;border:1px solid var(--line)}
+.pp>div{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;gap:12px}
+.pp .bf{background:var(--paper)}.pp .af{background:var(--yel);color:var(--navy)}
+.pp .tg{font-weight:800;font-size:14px;display:inline-flex;align-self:flex-start;padding:4px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.pp .af .tg{background:var(--navy);color:var(--yel);border:0}
+.pp p.q{font:700 clamp(19px,2.2vw,26px)/1.35 Unbounded,"Noto Sans Sinhala",sans-serif;letter-spacing:-.01em}
+html[lang=si] .pp p.q{font-family:"Noto Sans Sinhala",sans-serif;font-weight:800;line-height:1.55}
+.pp ul{margin:6px 0 0;padding-left:20px;display:grid;gap:6px;font-weight:600}
+@media(max-width:760px){.pp{grid-template-columns:1fr}}
+</style>
+<section class="band who" id="who" aria-labelledby="h-who">
+ <div class="w">
+  <h2 id="h-who" class="rv"><span lang="si">ඔයා කවුද? අපි ඔයා වෙනුවෙන් ඉන්නවා.</span><span lang="en">Who are you? We've got you.</span></h2>
+  <div class="pick rv" role="tablist" aria-label="Choose who you are" id="pick"></div>
+  <div class="pp rv" role="tabpanel" id="pp" aria-live="polite"></div>
+ </div>
+</section>
+
+<style>
+.fq{background:var(--paper);border-top:1px solid var(--line)}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:40px}
+details{background:var(--bg);border-radius:24px;padding:0 22px;border:1px solid var(--line)}
+details[open]{background:var(--pink);color:var(--navy);border-color:transparent}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;padding:18px 0;font-weight:800;font-size:17px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 6v12M6 12h12' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg);background-color:var(--navy)}
+details p{padding-bottom:20px}
+@media(max-width:820px){.fg{grid-template-columns:1fr}}
+</style>
+<section class="band fq" id="faq" aria-labelledby="h-faq">
+ <div class="w">
+  <h2 id="h-faq" class="rv"><span lang="si">ප්‍රශ්න තියෙනවද?</span><span lang="en">Got questions?</span></h2>
+  <p class="sub rv"><span lang="si">මෙතන නැති ප්‍රශ්නයක් නම් WhatsApp එකෙන් අහන්න.</span><span lang="en">If yours isn't here, just ask us on WhatsApp.</span></p>
+  <div class="fg" id="fg"></div>
+ </div>
+</section>
+
+<style>
+.end{background:var(--blue);color:#fff;text-align:center;overflow:hidden;position:relative}
+.end .huge{font:900 clamp(64px,15vw,210px)/.9 Unbounded,sans-serif;letter-spacing:-.06em;color:#fff;display:block}
+.end .huge b{color:var(--yel);font-weight:900}
+.end p{color:#D3DAFF;max-width:56ch;margin:22px auto 0;font-size:clamp(17px,1.8vw,19px)}
+.end .btn{margin-top:32px;min-height:66px;padding:16px 36px;font-size:18px;background:#fff;color:#118A42}
+.end .num{margin-top:16px;font-size:15px}.end .num a{color:#fff;font-weight:800}
+.b1,.b2{position:absolute;border-radius:40px 40px 40px 10px}.b1{width:160px;height:100px;background:var(--pink);left:4%;top:12%;transform:rotate(-10deg)}.b2{width:120px;height:80px;background:var(--yel);right:5%;bottom:14%;border-radius:40px 40px 10px 40px;transform:rotate(8deg)}
+@media(max-width:700px){.b1,.b2{display:none}}
+</style>
+<section class="band end" id="start" aria-labelledby="h-end">
+ <span class="b1" aria-hidden="true"></span><span class="b2" aria-hidden="true"></span>
+ <div class="w" style="position:relative">
+  <h2 id="h-end" class="rv"><span class="huge" lang="en">Let's talk<b>.</b></span><span class="huge" lang="si">කතා කරමු<b>.</b></span></h2>
+  <p class="rv"><span lang="si">ඔයා දැනටමත් English දන්නවා. තියෙන්නේ කතා කරන්න පටන් ගන්න විතරයි. එක message එකක් එවන්න — අපි ඉතුරු ටික පැහැදිලි කරන්නම්.</span><span lang="en">You already know English. All that's left is to start speaking. Send one message — we'll explain the rest.</span></p>
+  <a class="btn wa wa-x rv" href="https://wa.me/94743544760" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span lang="si">WhatsApp එකෙන් message කරන්න</span><span lang="en">Message us on WhatsApp</span></a>
+  <p class="num">WhatsApp: <a class="wa" href="https://wa.me/94743544760" target="_blank" rel="noopener">+94 74 354 4760</a></p>
+ </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--navy);color:#B4B8DA;padding:36px max(5vw,16px) calc(40px + env(safe-area-inset-bottom,0px))}
+:root[data-theme=dark] footer{background:#05071C}
+.ft{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;align-items:center;font-size:14.5px}
+footer .logo{color:#fff}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:10px;text-decoration:none}
+.fab .c{width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.45);position:relative}
+.fab .c::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:pu 2.4s ease-out infinite}
+.fab svg{width:32px;height:32px}
+@keyframes pu{to{transform:scale(1.6);opacity:0}}
+.fab .t{background:var(--paper);color:var(--ink);font-weight:800;font-size:14px;padding:9px 14px;border-radius:16px 16px 4px 16px;box-shadow:0 10px 24px -10px rgba(0,0,0,.35);border:1px solid var(--line)}
+@media(max-width:600px){.fab .t{display:none}}
+</style>
+<footer><div class="ft">
+ <a class="logo" href="#top"><span class="mk" aria-hidden="true"><i><b></b><b></b><b></b></i></span>BetterTalk</a>
+ <p>Real People. Real Conversations. Real Confidence.</p>
+ <p>WhatsApp: <a class="wa" href="https://wa.me/94743544760" target="_blank" rel="noopener" style="color:#fff">+94 74 354 4760</a> · © 2026 BetterTalk</p>
+</div></footer>
+<a class="fab wa" href="https://wa.me/94743544760" target="_blank" rel="noopener" aria-label="Chat with BetterTalk on WhatsApp"><span class="t"><span lang="si">කතා කරමුද?</span><span lang="en">Shall we talk?</span></span><span class="c"><svg aria-hidden="true"><use href="#wa"/></svg></span></a>
+
+<script>
+{
+const D=document,$=s=>D.querySelector(s),$$=s=>[...D.querySelectorAll(s)];
+const B=(si,en)=>`<span lang="si">${si}</span><span lang="en">${en}</span>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* avatar: illustrated Sri Lankan partner */
+$('#av1').innerHTML='<svg viewBox="0 0 44 44"><rect width="44" height="44" fill="#FFE680"/><path d="M6 44c1-9 7-13 16-13s15 4 16 13z" fill="#FF8FAB"/><path d="M19 26h6v7c-2 1.5-4 1.5-6 0z" fill="#8A5234"/><ellipse cx="22" cy="19" rx="8.5" ry="10" fill="#A0643F"/><path d="M22 8c-7 0-10.5 5-10 11 2-4 5-6.5 10-7 5 .5 8 3 10 7 .5-6-3-11-10-11z" fill="#24140C"/><path d="M12.4 19c-1 6-.5 11 1.5 14l2.5-1c-1.5-4-2-8-1.2-13zM31.6 19c1 6 .5 11-1.5 14l-2.5-1c1.5-4 2-8 1.2-13z" fill="#24140C"/><circle cx="19" cy="19.5" r="1.1" fill="#1B0F09"/><circle cx="25" cy="19.5" r="1.1" fill="#1B0F09"/><path d="M19.2 23.5q2.8 2.4 5.6 0" stroke="#5A2716" stroke-width="1.3" fill="none" stroke-linecap="round"/></svg>';
+$('#wv').innerHTML=Array.from({length:26},(_,i)=>`<i style="animation-delay:${(-(i*0.37)%1.1).toFixed(2)}s;height:${30+((i*37)%60)}%"></i>`).join('');
+
+const ph=['Could you say that again?','Let me think…','In my opinion,','Actually,','That makes sense!','Sorry, I meant…','How about you?','To be honest,','Nice to meet you!','Can I add something?'];
+$('#mt').innerHTML=[...ph,...ph].map(p=>`<span>${p}</span>`).join('');
+
+const th=[['Meeting එකේදී idea එකක් තියෙනවා. ඒත් sentence එක හදනකොට කතාව ඉවරයි.','In meetings, I have an idea — but by the time I form the sentence, the moment is gone.','හිතේ තියෙනවා, කටින් එන්නේ නෑ.','It\'s in my head, but it won\'t come out.'],
+ ['Interview එකේ "Tell me about yourself" ඇහුවම mind එක blank.','"Tell me about yourself" — and my mind goes completely blank.','දන්න දේවල් වුණත් අමතක වෙනවා.','Even the things I know disappear.'],
+ ['මුලින් සිංහලෙන් හිතලා, ඊට පස්සේ English වලට translate කරනවා.','I think in Sinhala first, then translate everything into English.','ඒ නිසා කතාව හෙමින්, අමාරුයි.','So I speak slowly and it feels heavy.'],
+ ['"Grammar වැරදුනොත් අනිත් අය හිනා වෙයිද?" කියලා බය.','"What if I make a mistake and people laugh?"','ඉතින් මුකුත් නොකියා ඉන්නවා.','So I just stay quiet.'],
+ ['Client call එකක් ආවම heart beat එක වැඩි වෙනවා. Email නම් අවුලක් නෑ.','A client call makes my heart race. Emails are fine.','කතා කරන එක තමයි ප්‍රශ්නේ.','Speaking is the problem.'],
+ ['Practice කරන්න කවුරුවත් නෑ. ගෙදරත් යාළුවෝ එක්කත් ඔක්කොම සිංහලෙන්.','I have no one to practise with. Home, friends — it\'s all Sinhala.','Practice නැතුව confidence එන්නේ නෑ.','And without practice, confidence never comes.']];
+$('#thread').innerHTML=th.map(t=>`<p class="tb rv">${B(t[0],t[1])}<small>${B(t[2],t[3])}</small></p>`).join('')+`<span class="dots rv" aria-hidden="true"><i></i><i></i><i></i></span><p class="tb ans rv">${B('ඒක ඔයාගේ වරදක් නෙමෙයි. ඔයාට අඩු knowledge නෙමෙයි — practice.','That\'s not your fault. What\'s missing isn\'t knowledge — it\'s practice.')}<small>${B('ඒ practice එක තමයි BetterTalk දෙන්නේ.','That practice is exactly what BetterTalk gives you.')}</small></p>`;
+
+const vo=[['Grammar rules, textbook exercises','Grammar rules and textbook exercises'],['ගුරුවරයා කතා කරනවා, ඔයා අහගෙන ඉන්නවා','The teacher talks, you listen'],['ලොකු class එකක — ඔයාට කතා කරන්න ලැබෙන්නේ ටිකයි','A big classroom — you rarely get a turn'],['Exams, marks, tests','Exams, marks and tests'],['Fixed timetable එකක්','A fixed timetable'],['අනිත් අය ඉස්සරහා වැරදෙයි කියලා බය','Fear of being wrong in front of others']];
+const vn=[['Natural, friendly කතා','Natural, friendly conversations'],['වැඩිපුරම කතා කරන්නේ ඔයා','You do most of the talking'],['One-to-one — ඔයයි ඔයාගේ partner යි','One-to-one — just you and your partner'],['Exams නෑ, pressure නෑ','No exams, no pressure'],['ඔයාට ගැලපෙන වෙලාවට — සතියට 3 පාරක්, විනාඩි 45 බැගින්','Your times — 3 × 45 minutes a week'],['Judgement-free, supportive space එකක්','A judgement-free, supportive space']];
+$('#v-old').innerHTML=vo.map(x=>`<li>${B(...x)}</li>`).join('');$('#v-new').innerHTML=vn.map(x=>`<li>${B(...x)}</li>`).join('');
+
+const sp=[['WhatsApp message එකක් එවන්න','Send a WhatsApp message','ඕනෑම button එකක් ඔබන්න — message එක දැනටමත් type කරලා.','Tap any button — the message is already typed for you.'],['ඔයා ගැන කියන්න','Tell us about you','ඔයාගේ goals සහ ගැලපෙන වෙලාවල්.','Your goals and the times that suit you.'],['Partner කෙනෙක් හමුවෙන්න','Meet your partner','Dedicated, friendly speaking partner කෙනෙක් එක්ක connect වෙන්න.','Get connected with a dedicated, friendly speaking partner.'],['කතා කරන්න!','Start talking!','සතියට sessions 3ක්, විනාඩි 45 බැගින්.','Three 45-minute sessions every week.']];
+$('#steps').innerHTML=sp.map((s,i)=>`<li class="rv"><span class="k">${i+1}</span><div><h3>${B(s[0],s[1])}</h3><p>${B(s[2],s[3])}</p></div></li>`).join('');
+
+const au=[
+ ['pro','Working professional','Working professional','"Meeting එකේදී මගේ අදහස කියන්න ඕනේ, ඒත් වචන හිරවෙනවා."','"I want to share my ideas in meetings, but the words get stuck."',['Meetings, presentations, client calls වලට practice','Practise for meetings, presentations and client calls'],['Workplace topics ගැන natural විදිහට කතා කරන්න පුරුදු වෙන්න','Get used to talking about work naturally'],['ඔයාගේ office hours වලට ගැලපෙන වෙලාවල්','Session times that fit around your job']],
+ ['uni','University student / graduate','University student / graduate','"Presentation එකක් කියනකොට hands දාඩිය දානවා."','"My palms sweat whenever I have to present."',['Presentations, vivas, group discussions වලට කලින් කතා කරලා පුරුදු වෙන්න','Rehearse out loud before presentations and vivas'],['ඔයාගේ subject එක ගැන English වලින් පැහැදිලි කරන්න','Explain your subject clearly in English'],['Lectures අතරේ ගැලපෙන වෙලාවට','Sessions that fit around lectures']],
+ ['job','Job seeker','Job seeker','"Interview එකේ answers දන්නවා. කියන්න ගියාම අවුල් වෙනවා."','"I know my answers — saying them in the interview is the hard part."',['Interview ප්‍රශ්න වලට ශබ්ද නගලා උත්තර දෙන්න පුරුදු වෙන්න','Practise answering interview questions out loud'],['"Tell me about yourself" එක සුමටව කියන්න','Say "Tell me about yourself" smoothly'],['Interview දවසට ලෑස්ති වෙලා යන්න','Walk in prepared on the day']],
+ ['shy','තේරෙනවා, ඒත් කතා කරන්න බයයි','I understand, but I hesitate','"මට ඔක්කොම තේරෙනවා. ඒත් කට ඇරියම translate කරන්න පටන් ගන්නවා."','"I understand everything — but when I speak, I start translating in my head."',['Judgement-free space එකක, වැරදි ගැන බය නැතුව කතා කරන්න','Speak freely in a judgement-free space'],['දැනටමත් දන්න English එක කෙලින්ම use කරන්න','Use the English you already know, directly'],['පොඩි පොඩි පියවරෙන් confidence හදාගන්න','Build confidence one conversation at a time']],
+ ['alone','Practice කරන්න කෙනෙක් නෑ','No one to practise with','"English කතා කරන්න කැමතියි. ඒත් මගේ අවට ඔක්කොම සිංහලෙන්."','"I\'d love to speak English, but everyone around me speaks Sinhala."',['සතියට තුන් පාරක් ඔයා එක්ක කතා කරන්න dedicated partner කෙනෙක්','A dedicated partner who talks with you three times a week'],['නිතිපතා practice routine එකක්','A regular practice routine'],['ඔයා කැමති topics ගැන කතා','Conversations about things you enjoy']]];
+let who=0;
+function rWho(){
+ $('#pick').innerHTML=au.map((a,i)=>`<button role="tab" type="button" id="w-${a[0]}" aria-selected="${i===who}" aria-controls="pp" data-i="${i}">${B(a[1],a[2])}</button>`).join('');
+ const a=au[who];
+ $('#pp').innerHTML=`<div class="bf"><span class="tg">${B('දැන්','Right now')}</span><p class="q">${B(a[3],a[4])}</p></div><div class="af"><span class="tg">${B('BetterTalk එක්ක','With BetterTalk')}</span><ul>${a.slice(5).map(x=>`<li>${B(...x)}</li>`).join('')}</ul></div>`;
+}
+$('#pick').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;who=+b.dataset.i;rWho();$('#w-'+au[who][0]).focus()});
+rWho();
+
+const fq=[['මේක English class එකක්ද?','Is this an English class?','නෑ. BetterTalk කියන්නේ speaking practice service එකක්. Grammar lessons, exams, homework නෑ — ඔයාගේ partner එක්ක natural කතා විතරයි.','No. BetterTalk is a speaking-practice service. No grammar lessons, exams or homework — just natural conversations with your partner.'],
+ ['මගේ English හොඳ මදි නම්?','What if my English isn\'t good enough?','English තේරෙනවා නම් ඇති. BetterTalk හැදුවේම English තේරුණත් කතා කරන්න අමාරු අයට. වැරදි වෙන එක practice එකේ කොටසක්.','If you understand English, you\'re ready. BetterTalk is made for people who understand but find speaking hard. Mistakes are part of practising.'],
+ ['Sessions කීයක්ද? කොච්චර වෙලාද?','How many sessions, and how long?','සතියට sessions 3ක්, එකක් විනාඩි 45යි.','Three sessions a week, 45 minutes each.'],
+ ['වෙලාව මට තෝරගන්න පුළුවන්ද?','Can I choose the time?','ඔව්. ගැලපෙන වෙලාවල් අපිට කියන්න — schedule එක හදන්නේ ඒ අනුව.','Yes. Tell us the times that suit you and your schedule is arranged around them.'],
+ ['කාත් එක්කද කතා කරන්නේ?','Who will I talk to?','ඔයාට dedicated, friendly, supportive speaking partner කෙනෙක්. හැම කතාවක්ම one-to-one.','A dedicated, friendly and supportive speaking partner. Every conversation is one-to-one.'],
+ ['මොනවා ගැනද කතා කරන්නේ?','What will we talk about?','එදිනෙදා දේවල්, වැඩ, studies, interviews, ඔයා කැමති topics — ඔයාගේ goals වලට ගැලපෙන විදිහට.','Everyday life, work, studies, interviews and things you enjoy — shaped around your goals.'],
+ ['Fee එක කීයද?','How much does it cost?','Pricing ගැන WhatsApp එකෙන් අහන්න — අපි විස්තර එවන්නම්.','Please ask us on WhatsApp and we\'ll share the details.'],
+ ['පටන් ගන්නේ කොහොමද?','How do I get started?','මේ page එකේ ඕනෑම WhatsApp button එකක් ඔබලා message එකක් එවන්න.','Tap any WhatsApp button on this page and send us a message.']];
+$('#fg').innerHTML=fq.map((f,i)=>`<details class="rv"${i===0?' open':''}><summary>${B(f[0],f[1])}</summary><p>${B(f[2],f[3])}</p></details>`).join('');
+
+/* challenge */
+const T={day:[['Describe your perfect weekend.','ඔයාගේ perfect weekend එක කොහොමද?',['For me, a perfect weekend is…','I usually like to…','The best part is…']],['Talk about your favourite food and why you love it.','ඔයා ගොඩක් කැමති කෑම මොකක්ද? ඇයි?',['My favourite food is…','I love it because…','The best place to eat it is…']],['Tell me about a place in Sri Lanka you love to visit.','ලංකාවේ ඔයා ආයේ ආයේ යන්න කැමති තැනක් ගැන.',['One place I really love is…','When I go there, I…','You should visit because…']],['What did you do yesterday, from morning to night?','ඊයේ උදේ ඉඳන් රෑ වෙනකම් කරපු දේවල්.',['Yesterday, I woke up at…','After that, I…','In the evening,…']],['Talk about a film or series you watched recently.','ළඟදී බලපු film එකක් හරි series එකක් ගැන.',['Recently, I watched…','It\'s about…','I liked it because…']],['Describe your hometown to someone who has never been there.','ඔයාගේ ගම ගැන කවදාවත් ගිහින් නැති කෙනෙකුට කියන්න.',['I\'m from…','It\'s a place where…','If you visit, you should…']]],
+ work:[['Introduce yourself to a new team.','අලුත් team එකකට ඔයාව හඳුන්වලා දෙන්න.',['Hi everyone, I\'m…','I\'ll be working on…','I\'m looking forward to…']],['Explain what you do at work or university in simple words.','ඔයාගේ job එක හරි studies හරි සරලව පැහැදිලි කරන්න.',['Basically, I…','On a typical day, I…','The most interesting part is…']],['Give a quick update on a task you are working on.','කරගෙන යන task එකක quick update එකක්.',['Just a quick update on…','So far, I have…','Next, I\'m planning to…']],['Politely ask your manager for more time on a deadline.','Deadline එකට තව වෙලාව ඕනේ කියලා ආචාරශීලීව අහන්න.',['Could I talk to you about…','I\'d like to ask for…','I can have it ready by…']],['Describe a problem you solved at work or university.','ඔයා විසඳපු ප්‍රශ්නයක් ගැන කියන්න.',['There was a time when…','What I did was…','In the end,…']],['Suggest a new idea in a team meeting.','Team meeting එකකදී අලුත් idea එකක් propose කරන්න.',['I have a suggestion…','What if we tried…','I think this could help because…']]],
+ int:[['Tell me about yourself.','Interview එකක පළවෙනි ප්‍රශ්නය — කෙටියෙන්, පැහැදිලිව.',['I\'m a… with experience in…','Recently, I have been…','I\'m now looking for…']],['Why do you want this job?','මේ job එකට ඇයි ඔයා කැමති?',['I\'m interested in this role because…','I believe I can contribute by…','It fits my goal of…']],['What are your strengths and weaknesses?','ඔයාගේ strengths සහ දියුණු කරගන්න ඕනේ දේවල්.',['One of my strengths is…','For example,…','Something I\'m working on is…']],['Where do you see yourself in five years?','අවුරුදු පහකින් ඔයා කොහෙද?',['In five years, I hope to…','I\'d like to grow in…','To get there, I plan to…']],['Tell me about a time you faced a challenge.','ඔයා අභියෝගයකට මුහුණ දුන්න අවස්ථාවක්.',['A challenge I faced was…','I handled it by…','What I learned was…']],['Why should we hire you?','ඇයි අපි ඔයාව තෝරගන්න ඕනේ?',['You should hire me because…','I bring…','I\'m confident that I can…']]]};
+const CL={day:['එදිනෙදා topic','Everyday topic'],work:['Workplace topic','Workplace topic'],int:['Interview question','Interview question']};
+let cat='day',idx=0,lang='en';
+function show(){const t=T[cat][idx];$('#cl').innerHTML=B(...CL[cat]);$('#cn').textContent=`${idx+1} / ${T[cat].length}`;$('#cq').textContent=t[0];$('#ch').textContent=lang==='si'?t[1]:'Keep talking for the full minute. Use a starter if you get stuck.';$('#cs').innerHTML=t[2].map(x=>`<span>${esc(x)}</span>`).join('')}
+$$('.cats button').forEach(b=>b.addEventListener('click',()=>{cat=b.dataset.c;idx=0;$$('.cats button').forEach(x=>x.setAttribute('aria-selected',x===b));reset();show()}));
+$('#roll').addEventListener('click',()=>{const h=$('#cq');h.classList.add('sh');setTimeout(()=>{let n;do{n=Math.floor(Math.random()*T[cat].length)}while(n===idx);idx=n;reset();show();h.classList.remove('sh')},220)});
+const L=60;let left=L,tid=null;
+function paint(){$('#tm').textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`;$('#tf').style.width=`${(L-left)/L*100}%`;$('#pbar').setAttribute('aria-valuenow',L-left)}
+const go=t=>$('#go').innerHTML=t;
+function reset(){clearInterval(tid);tid=null;left=L;paint();go('Start');$('#fin1').classList.remove('on')}
+$('#go').addEventListener('click',()=>{
+ if(tid){clearInterval(tid);tid=null;go(B('Continue','Continue'));return}
+ if(left<=0)reset();$('#fin1').classList.remove('on');go('Pause');
+ tid=setInterval(()=>{left--;paint();if(left<=0){clearInterval(tid);tid=null;go(B('ආයේ කරමු','Again'));$('#fin1').classList.add('on')}},1000)});
+$('#rs').addEventListener('click',reset);
+
+/* language + WhatsApp */
+const MSG={si:'ආයුබෝවන්! මට BetterTalk speaking sessions ගැන වැඩි විස්තර දැනගන්න කැමතියි.',en:'Hello! I would like to know more about BetterTalk speaking sessions.'};
+const META={si:['BetterTalk | English කතා කරන්න partner කෙනෙක්','BetterTalk — English දන්නවා, ඒත් කතා කරන්න අමාරුද? Friendly speaking partner කෙනෙක් එක්ක සතියට sessions 3ක්, විනාඩි 45 බැගින්, ඔයාට ගැලපෙන වෙලාවට.'],en:['BetterTalk | English speaking practice in Sri Lanka','BetterTalk pairs you with a friendly speaking partner for three 45-minute English conversations a week, at times that suit you. No exams, no pressure.']};
+function setLang(l){lang=l;D.documentElement.lang=l;$$('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ D.title=META[l][0];$('meta[name=description]').setAttribute('content',META[l][1]);
+ const u='https://wa.me/94743544760?text='+encodeURIComponent(MSG[l]);$$('a.wa').forEach(a=>a.href=u);show();
+ try{localStorage.setItem('btLang',l)}catch(e){}}
+$$('.sw button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let sv='en';try{sv=localStorage.getItem('btLang')||'en'}catch(e){}
+setLang(sv==='si'?'si':'en');paint();
+
+/* reveal on scroll */
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ D.documentElement.classList.add('js');
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+ $$('.rv').forEach((el,i)=>{if(el.getBoundingClientRect().top<innerHeight)el.classList.add('in');io.observe(el)});
+}
+}
+</script>
+</body>
+</html>
